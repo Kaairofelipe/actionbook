@@ -22,7 +22,7 @@
     "@actionbookdev/sdk": "workspace:*",
     "@ai-sdk/openai": "^2.0.87",
     "@browserbasehq/stagehand": "^3.0.6",
-    "ai": "^5.0.0",
+    "ai": "^6.0.191",
     "dotenv": "^17.2.3",
     "zod": "^3.24.3"
   },
