@@ -38,14 +38,14 @@
   "dependencies": {
     "@actionbookdev/browser-profile": "workspace:*",
     "@aws-sdk/client-bedrock-runtime": "^3.966.0",
-    "undici": "^6.0.0"
+    "undici": "^6.28.0"
   },
   "devDependencies": {
     "@ai-sdk/amazon-bedrock": "^3.0.0",
     "@types/node": "^22.10.2",
     "tsup": "^8.0.0",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.9"
+    "vitest": "^3.2.6"
   },
   "peerDependencies": {
     "@browserbasehq/stagehand": ">=1.0.0",
